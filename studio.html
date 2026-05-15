@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atlas Home — Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/studio.css" />
+  </head>
+  <body class="studio-page">
+    <header class="studio-header">
+      <nav class="container py-2" aria-label="Main navigation">
+        <div class="row align-items-center g-2">
+          <div class="col-12 col-lg-auto">
+            <a class="studio-logo font-display" href="studio.html" aria-label="Atlas Home">
+              Atlas <span class="studio-logo-accent">Home</span>
+            </a>
+          </div>
+          <div class="col-12 col-lg">
+            <ul class="studio-nav-links justify-content-lg-end">
+              <li><a href="index.html">Hi-fi</a></li>
+              <li><a href="wireframe.html">Wireframe</a></li>
+              <li><a href="studio.html" aria-current="page">Studio</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="studio-hero" aria-label="Hero">
+        <div class="studio-hero-bg d-none d-lg-block" aria-hidden="true">
+          <p class="studio-hero-overlay-text font-display">
+            Curated interiors for calm, collected living
+          </p>
+        </div>
+        <div class="container studio-hero-inner">
+          <div class="row">
+            <div class="col-12 col-lg-5">
+              <div class="studio-form-card shadow">
+                <h1 class="studio-form-title font-display">Book a design consult</h1>
+                <form class="studio-form" action="#" method="post">
+                  <div class="mb-3">
+                    <label for="st-name" class="form-label visually-hidden">Name</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="st-name"
+                      name="name"
+                      placeholder="Name"
+                      required
+                    />
+                  </div>
+                  <div class="mb-3">
+                    <label for="st-email" class="form-label visually-hidden">Email</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="st-email"
+                      name="email"
+                      placeholder="Email"
+                      required
+                    />
+                  </div>
+                  <div class="mb-4">
+                    <label for="st-phone" class="form-label visually-hidden">Phone</label>
+                    <input
+                      type="tel"
+                      class="form-control"
+                      id="st-phone"
+                      name="phone"
+                      placeholder="Phone"
+                      required
+                    />
+                  </div>
+                  <button type="submit" class="btn btn-studio w-100 text-white">
+                    Request consult
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="studio-hero-mobile d-lg-none" aria-hidden="true"></div>
+      </section>
+
+      <section class="studio-feature-bar" aria-label="Features">
+        <div class="container py-4 py-lg-5">
+          <div class="row align-items-center g-4">
+            <div class="col-12 col-lg-5">
+              <h2 class="studio-feature-title font-display mb-0">
+                Thoughtful furnishings for every room in your home.
+              </h2>
+            </div>
+            <div class="col-12 col-lg-7">
+              <ul class="studio-feature-list list-unstyled mb-0">
+                <li>
+                  <i class="fa-solid fa-check studio-feature-check" aria-hidden="true"></i>
+                  Complimentary room planning sessions
+                </li>
+                <li>
+                  <i class="fa-solid fa-check studio-feature-check" aria-hidden="true"></i>
+                  White-glove delivery and placement
+                </li>
+                <li>
+                  <i class="fa-solid fa-check studio-feature-check" aria-hidden="true"></i>
+                  Flexible payment plans available
+                </li>
+                <li>
+                  <i class="fa-solid fa-check studio-feature-check" aria-hidden="true"></i>
+                  30-day satisfaction promise
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="studio-content" aria-label="Featured collection">
+        <div class="container py-5 py-lg-6">
+          <div class="row align-items-center g-4 g-lg-5">
+            <div class="col-12 col-md-6 order-2 order-md-1">
+              <img
+                src="img/studio-accent.jpg"
+                alt="Warm minimalist living room with terracotta accents"
+                class="studio-content-image img-fluid w-100"
+                width="600"
+                height="750"
+              />
+            </div>
+            <div class="col-12 col-md-6 order-3 order-md-2">
+              <h2 class="studio-content-heading font-display">The Artisan Collection</h2>
+              <p class="studio-content-text">
+                Hand-selected pieces in natural woods, woven textures, and
+                earthy tones—designed to layer beautifully and age with your
+                home.
+              </p>
+              <a href="#" class="btn btn-studio-cta">Explore collection</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="studio-cards" aria-label="Services">
+        <div class="container pb-5 pb-lg-6">
+          <div class="row g-4 studio-cards-row">
+            <div class="col-12 col-md-4">
+              <article class="studio-card h-100">
+                <div class="studio-card-icon" aria-hidden="true">
+                  <i class="fa-solid fa-palette"></i>
+                </div>
+                <h3 class="studio-card-title font-display">Design studio</h3>
+                <p class="studio-card-text mb-0">
+                  Work one-on-one with our stylists to plan your space.
+                </p>
+              </article>
+            </div>
+            <div class="col-12 col-md-4">
+              <article class="studio-card studio-card--featured h-100">
+                <div class="studio-card-icon" aria-hidden="true">
+                  <i class="fa-solid fa-couch"></i>
+                </div>
+                <h3 class="studio-card-title font-display">Custom orders</h3>
+                <p class="studio-card-text mb-0">
+                  Tailored upholstery and finishes made to your specifications.
+                </p>
+              </article>
+            </div>
+            <div class="col-12 col-md-4">
+              <article class="studio-card h-100">
+                <div class="studio-card-icon" aria-hidden="true">
+                  <i class="fa-solid fa-store"></i>
+                </div>
+                <h3 class="studio-card-title font-display">Showrooms</h3>
+                <p class="studio-card-text mb-0">
+                  Visit us in person to see materials and layouts up close.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="studio-map" aria-label="Showroom locations">
+        <img
+          src="img/studio-map.jpg"
+          alt="Map of Atlas Home showroom locations"
+          class="studio-map-image img-fluid w-100"
+          width="1440"
+          height="400"
+        />
+      </section>
+    </main>
+
+    <footer class="studio-footer">
+      <div class="container py-4">
+        <div class="row align-items-center justify-content-between g-3">
+          <div class="col-12 col-md-auto text-center text-md-start">
+            <a class="studio-logo font-display" href="studio.html" aria-label="Atlas Home">
+              Atlas <span class="studio-logo-accent">Home</span>
+            </a>
+          </div>
+          <div class="col-12 col-md-auto">
+            <ul
+              class="list-unstyled d-flex justify-content-center justify-content-md-end gap-3 mb-0"
+            >
+              <li>
+                <a href="#" class="studio-social-link" aria-label="Facebook">
+                  <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="studio-social-link" aria-label="Instagram">
+                  <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="studio-social-link" aria-label="Pinterest">
+                  <i class="fa-brands fa-pinterest-p" aria-hidden="true"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
