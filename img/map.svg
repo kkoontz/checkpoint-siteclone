@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 400" role="img" aria-label="Store locations map">
+  <rect width="1440" height="400" fill="#0058a3"/>
+  <path fill="#ffdb00" opacity="0.35" d="M0 280 Q360 180 720 240 T1440 200 L1440 400 L0 400 Z"/>
+  <path fill="#ffdb00" opacity="0.5" d="M0 320 Q480 220 960 300 T1440 260 L1440 400 L0 400 Z"/>
+  <g fill="#ffffff" opacity="0.9">
+    <circle cx="320" cy="160" r="12"/>
+    <circle cx="580" cy="120" r="10"/>
+    <circle cx="820" cy="190" r="14"/>
+    <circle cx="1080" cy="140" r="11"/>
+    <circle cx="1220" cy="220" r="9"/>
+  </g>
+  <g fill="#ffdb00">
+    <circle cx="320" cy="160" r="6"/>
+    <circle cx="580" cy="120" r="5"/>
+    <circle cx="820" cy="190" r="7"/>
+    <circle cx="1080" cy="140" r="5"/>
+    <circle cx="1220" cy="220" r="4"/>
+  </g>
+  <text x="720" y="340" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700">Find a store near you</text>
+</svg>
